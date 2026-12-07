@@ -16,5 +16,6 @@
 Width / design / issue / change / result:
 
 ## Design explanation
+make my image and thought of an idea
 
 ## Questions for Mr. Hinkle
